@@ -2,7 +2,7 @@ Welcome to the PySolid wiki!
 
 ### Update all pre-compiled C extensions (`solid.cpy*.so`) for `solid.for`
 
-Create conda environments for different python versions as below, if you have not done so. Run `conda env list` to check it.
+Create conda environments for different python versions as below, if you have not done so. Run `conda env list` to check it. Use the `test/conda.txt` with numpy version constraint instead of the default requirements.txt to **maximize the compatibility** of the generated C extension files.
 
 ```bash
 cd ~/tools/PySolid/pysolid
