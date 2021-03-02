@@ -5,11 +5,11 @@ Welcome to the PySolid wiki!
 Create conda environments for different python versions as below, if you have not done so. Run `conda env list` to check it.
 
 ```bash
-cd ~/tools/PySolid/docs
-conda create --name test36; conda activate test36; conda install python=3.6 --file requirements.txt --yes; conda deactivate
-conda create --name test37; conda activate test37; conda install python=3.7 --file requirements.txt --yes; conda deactivate
-conda create --name test38; conda activate test38; conda install python=3.8 --file requirements.txt --yes; conda deactivate
-conda create --name test39; conda activate test39; conda install python=3.9 --file requirements.txt --yes; conda deactivate
+cd ~/tools/PySolid/pysolid
+conda create --name test36 --yes; conda activate test36; conda install python=3.6 --file ../test/conda.txt   --yes; conda deactivate
+conda create --name test37 --yes; conda activate test37; conda install python=3.7 --file ../test/conda.txt   --yes; conda deactivate
+conda create --name test38 --yes; conda activate test38; conda install python=3.8 --file ../test/conda.txt   --yes; conda deactivate
+conda create --name test39 --yes; conda activate test39; conda install python=3.9 --file ../test/conda39.txt --yes; conda deactivate
 ```
 
 Run the following to compile the `solid.for` for all supported python versions.
